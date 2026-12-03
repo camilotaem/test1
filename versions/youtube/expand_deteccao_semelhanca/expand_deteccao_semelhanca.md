@@ -23,8 +23,6 @@ VP of Government Affairs & Public Policy, YouTube
 
 * Copiar link
 
-  Copiar link
-
 O YouTube é o lugar onde o mundo vem para entender os eventos que moldam suas vidas — desde notícias de última hora até os debates que movem o discurso cívico. À medida que o conteúdo gerado por IA evolui, os indivíduos no centro dessas conversas precisam de ferramentas confiáveis para proteger suas identidades.
 
 No ano passado, lançamos a [detecção de imagem (likeness detection)](https://www.google.com/search?q=https://blog.youtube/news-and-events/updating-our-approach-to-generative-ai/) para criadores no [Programa de Parcerias do YouTube](https://www.youtube.com/creators/partner-program/), uma ferramenta pioneira no setor para gerenciar conteúdo gerado por IA. Hoje, estamos expandindo para um grupo piloto de autoridades governamentais, jornalistas e candidatos políticos.

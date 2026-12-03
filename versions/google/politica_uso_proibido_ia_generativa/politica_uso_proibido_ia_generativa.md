@@ -1,6 +1,8 @@
+Observação: vamos atualizar a Política de Uso Proibido da IA Generativa em 5 de janeiro de 2027. [Veja uma prévia](/terms/generative-ai/use-policy/update?hl=pt-br).
+
 # Política de uso proibido da IA generativa
 
-Última modificação: 17 de dezembro de 2024
+Última modificação: 17 de dezembro de 2024 | [Versões arquivadas](/terms/generative-ai/use-policy/archive?hl=pt-br)
 
 Os modelos de IA generativa podem ajudar você a aprender, entender e criar. Esperamos que você interaja com eles de maneira responsável, legal e segura. As restrições abaixo se aplicam às suas interações com a IA generativa nos produtos e serviços do Google que se referem a esta política.
 
