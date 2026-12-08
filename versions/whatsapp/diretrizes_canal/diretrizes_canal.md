@@ -11,7 +11,7 @@ O WhatsApp pode tomar medidas contra os canais que violarem as seguintes Diretri
 * Não compartilhe conteúdo ilegal ou participe de atividades ilegais. Isso inclui conteúdo que explore sexualmente ou ponha em risco crianças (incluindo material de abuso sexual infantil) ou que apoie organizações ou indivíduos extremistas violentos ou criminosos. Os canais não devem facilitar a exploração de pessoas, incluindo tráfico humano, ou compartilhar conteúdo que retrate, ameace ou promova violência, abuso ou exploração sexual. Não compartilhe propriedade intelectual que você não tem o direito de usar.
 * Não compartilhe conteúdo que possa causar danos sérios às pessoas. Isso inclui conteúdo que constitua uma ameaça crível à segurança pública ou pessoal, incitação à violência, organização ou coordenação de atividades violentas ou criminosas, ou que encorajem suicídio ou automutilação.
 * Não participe de fraudes. Isso inclui atividade ou conteúdo que propositalmente engane, se passe por ou intencionalmente falsifique a identidade ou que dê golpes, cometa fraudes ou explore o WhatsApp ou nossos usuários.
-* Mantenha o conteúdo apropriado para a faixa etária de todos os usuários do WhatsApp. Por exemplo, os Canais não devem incluir imagens que sejam excessivamente violentas ou explícitas ou que contenham conteúdo sexualmente explícito ou pornografia, conforme restrições das app stores. Os Canais não devem ser usados para facilitar serviços sexuais comerciais ou para oferecer e/ou realizar transações de bens regulados ou restritos.
+* Mantenha o conteúdo apropriado para a faixa etária de todos os usuários do WhatsApp. Por exemplo, os Canais não devem incluir imagens que sejam excessivamente violentas ou explícitas ou que contenham conteúdo sexualmente explícito ou pornografia, conforme restrições das lojas de apps. Os Canais não devem ser usados para facilitar serviços sexuais comerciais ou para oferecer e/ou realizar transações de bens regulados ou restritos.
 
 ### Como aplicamos as Diretrizes dos Canais
 
@@ -21,7 +21,7 @@ O WhatsApp pode tomar medidas, usando ferramentas automáticas, análise humana 
 
 O tratamento automatizado de dados é fundamental para nosso processo de análise e automatiza decisões em determinadas áreas em que o conteúdo dos Canais tem grandes chances de violar estas Diretrizes dos Canais.
 
-A automação também nos ajuda a priorizar as análises, encaminhando canais potencialmente violadores a analistas humanos com a especialização e o conhecimento do idioma certos, para que nossas equipes possam se concentrar primeiro nos casos mais importantes.
+A automação também nos ajuda a priorizar as análises, encaminhando canais com possíveis violações a analistas humanos com a especialização e o conhecimento do idioma certos, para que nossas equipes possam se concentrar primeiro nos casos mais importantes.
 
 *Equipes de análise humana*
 
@@ -29,7 +29,7 @@ Quando um canal necessita de análise adicional, nossos sistemas automatizados o
 
 *Violações da lei local*
 
-O WhatsApp analisa e responde a determinações legais válidas emitidas por autoridades nos países onde operamos. Também podemos receber ordens judiciais para restringir contas dos Canais do WhatsApp. Sempre avaliamos a legitimidade e integridade de uma solicitação governamental antes de tomar qualquer medida.
+O WhatsApp analisa e responde a determinações legais válidas emitidas por autoridades nos países onde operamos. Também podemos receber ordens judiciais para restringir contas dos Canais do WhatsApp. Sempre avaliamos a legitimidade e integridade de um pedido do governo antes de tomar qualquer medida.
 
 ### Medidas que podemos tomar
 
@@ -52,10 +52,10 @@ Podemos tomar medidas adicionais conforme os Termos de Serviço Suplementares do
 
 ### Processo de gerenciamento de reclamações dos Canais
 
-*Monitoramento dos Canais:* conforme descrito acima, podemos tomar medidas quanto aos canais quando determinarmos que eles violam os nossos termos ou políticas, incluindo estas Diretrizes dos Canais. Caso discorde de alguma decisão que tenhamos tomado, é possível fazer uma apelação dessa decisão na página de informações dos seus Canais. Também é possível enviar uma apelação por meio do suporte do WhatsApp [aqui](https://www.whatsapp.com/contact/?subject=messenger). Se determinarmos que houve um erro em nossa decisão, reverteremos a aplicação.
+*Monitoramento dos canais:* conforme descrito acima, podemos tomar medidas quanto aos canais quando determinarmos que eles violam os nossos termos ou políticas, incluindo estas Diretrizes dos Canais. Caso discorde de alguma decisão que tenhamos tomado, é possível fazer uma apelação dessa decisão na página de informações dos seus Canais. Também é possível fazer uma apelação pelo suporte do WhatsApp [aqui](https://www.whatsapp.com/contact/?subject=messenger). Se determinarmos que houve um erro em nossa decisão, reverteremos a aplicação.
 
-*Desativação de contas:* se desabilitarmos sua conta devido a uma violação destas Diretrizes dos Canais ou dos Termos de Serviço, é possível fazer uma apelação dessa decisão, conforme descrito [aqui](https://faq.whatsapp.com/465883178708358).
+*Desativação de contas:* se desabilitarmos sua conta devido a uma violação destas Diretrizes dos Canais ou dos Termos de Serviço, será possível fazer uma apelação dessa decisão, conforme descrito [aqui](https://faq.whatsapp.com/465883178708358).
 
-Caso você discorde de uma decisão sobre conteúdo que tenhamos tomado nos Canais e seja um usuário na União Europeia, é possível levar essa decisão a um comitê extrajudicial certificado de resolução de conflitos para resolver o problema. [Ver opções](https://digital-strategy.ec.europa.eu/en/policies/dsa-out-court-dispute-settlement#ecl-inpage-List-of-bodies).
+Caso você discorde de uma decisão sobre conteúdo que tenhamos tomado nos Canais e seja um usuário na União Europeia, será possível levar essa decisão a um comitê extrajudicial certificado de resolução de conflitos para resolver o problema. [Ver opções](https://digital-strategy.ec.europa.eu/en/policies/dsa-out-court-dispute-settlement#ecl-inpage-List-of-bodies).
 
 *Denúncias de usuários*: se você denunciar um conteúdo postado por outras pessoas, mas determinarmos que ele não vai contra nossos termos ou políticas, informaremos a você. Caso discorde de alguma decisão que tenhamos tomado, é possível fazer uma apelação dessa decisão. Se determinarmos que houve um erro em nossa decisão, reverteremos a aplicação.

@@ -6,7 +6,7 @@ Se o canal for encerrado, os participantes do Programa de Parcerias do YouTube n
 
 ### Evasão de encerramento do canal
 
-Se o seu canal do YouTube é encerrado, você não consegue mais usar, ter ou criar outros canais na plataforma. Você também não pode permitir que outras pessoas que tiveram o canal encerrado usem o seu canal para burlar o encerramento.
+Se o seu canal do YouTube é encerrado, você não consegue mais usar, ter ou criar outros canais na plataforma. Também não é possível permitir que outras pessoas que tiveram o canal do YouTube encerrado usem o seu canal para burlar essa decisão.
 
 Isso é válido para os canais que você tem, aqueles que criar ou adquirir e todos os canais em que se destaca ou aparece com frequência.
 
@@ -38,7 +38,7 @@ Você pode receber uma notificação sobre o encerramento do canal por e-mail ou
 
 Se não for possível enviar uma contestação seguindo as etapas acima, use [este formulário](/accounts/contact/suspended?p=youtube).
 
-**Observação**: os criadores de conteúdo têm até 1 ano a partir da data de encerramento do canal para enviar uma contestação e só podem enviar duas contestações no período de 1 ano. Também há um limite de contestações por canal encerrado.
+**Observação**: os criadores de conteúdo têm até 1 ano a partir da data de encerramento do canal para enviar uma contestação. Um YouTuber só pode enviar duas contestações no período de 1 ano. Também há um limite de contestações por canal encerrado.
 
 ## Verificar o status de uma contestação de encerramento
 
@@ -57,7 +57,9 @@ Acesse a [Central de Direitos Autorais](https://youtube.com/yt/copyright/) para 
 
 **Observação**: preencher uma contranotificação dá início a um processo judicial.
 
-## Fazer o download de dados para encerramentos de canais
+Caso seu canal tenha sido encerrado por ter vínculo com outro canal encerrado, você pode enviar uma contestação diretamente no [YouTube Studio](https://studio.youtube.com/) se acreditar que essa decisão foi um engano. Se preferir, use [este formulário](/accounts/contact/suspended?p=youtube) para contestar.
+
+## Baixar dados de canais encerrados
 
 Se o canal for encerrado, você não poderá fazer o download do seu conteúdo do YouTube, mas ainda será possível salvar suas informações do Google. [Saiba como](https://support.google.com/accounts/answer/3024190).
 
