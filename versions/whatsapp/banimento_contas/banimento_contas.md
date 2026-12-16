@@ -23,7 +23,7 @@ Você não poderá acessar seu histórico de conversas nem os backups enquanto s
 
 Para acessar sua conta do WhatsApp após o banimento ser cancelado, será necessário verificar sua conta com seu número de telefone. Acesse nosso site para baixar o [WhatsApp](https://www.whatsapp.com/download/) ou o app [WhatsApp Business](https://whatsappbusiness.com/).
 
-**Observação**: não oferecemos suporte a apps ou versões não autorizadas do WhatsApp, nem a aparelhos não compatíveis ou com jailbreak ou root. Para orientações sobre a compatibilidade de dispositivos e apps, saiba mais sobre os sistemas operacionais compatíveis [neste artigo](https://faq.whatsapp.com/1150261202542208?helpref=faq_content). Para mais informações sobre apps não oficiais e por que não oferecemos suporte a esses apps, leia [este artigo](https://faq.whatsapp.com/1217634902127718?helpref=faq_content).
+**Observação**: não oferecemos suporte a apps ou versões não autorizadas do WhatsApp, nem a dispositivos não compatíveis ou com jailbreak ou root. Para orientações sobre a compatibilidade de dispositivos e apps, saiba mais sobre os sistemas operacionais compatíveis [neste artigo](https://faq.whatsapp.com/1150261202542208?helpref=faq_content). Para mais informações sobre apps não oficiais e por que não oferecemos suporte a esses apps, leia [este artigo](https://faq.whatsapp.com/1217634902127718?helpref=faq_content).
 
 ## Artigos relacionados
 
@@ -31,6 +31,6 @@ Para acessar sua conta do WhatsApp após o banimento ser cancelado, será necess
 * [Sobre contas restritas](https://faq.whatsapp.com/717472490411581?helpref=faq_content)
 * [Sobre o banimento de contas no caso de uso de apps não oficiais](https://faq.whatsapp.com/1064395290901991?helpref=faq_content)
 * [Sobre contas temporariamente banidas](https://faq.whatsapp.com/1848531392146538?helpref=faq_content)
-* Como [usar o WhatsApp com responsabilidade](https://faq.whatsapp.com/361005896189245?helpref=faq_content)
+* [Como usar o WhatsApp com responsabilidade](https://faq.whatsapp.com/361005896189245?helpref=faq_content)
 * [Como manter a segurança no WhatsApp](https://faq.whatsapp.com/1313491802751163?helpref=faq_content)
 * Após o [banimento da sua conta ser cancelado](https://faq.whatsapp.com/1297640017664693?helpref=faq_content)
