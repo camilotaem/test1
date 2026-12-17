@@ -81,7 +81,7 @@ Se você se deparar com suspeita de CSAM, [denuncie](https://support.tiktok.com/
 Se você ou alguém que você conhece sofreu abuso:
 
 * **Ligue para os serviços de emergência imediatamente se alguém estiver em perigo imediato**
-* **Entre em contato com uma [linha de ajuda ou serviço de apoio local](/safety/pt-BR/community-support/sexual-assault?lang=pt-BR)**
+* **Entre em contato com uma [linha de ajuda ou serviço de apoio local](/safety/pt-BR/community-support/sexual-assault-resources?lang=pt-BR)**
 * **Se você acha que sua privacidade íntima foi violada no TikTok, denuncie [aqui](https://www.tiktok.com/legal/report/privacy?lang=pt-BR)**
 
 Mais informações
@@ -97,7 +97,7 @@ Temos o compromisso de oferecer um espaço que adote a igualdade de gênero, apo
 Se você ou alguém que você conhece sofreu abuso:
 
 * **Ligue para os serviços de emergência se alguém estiver em perigo imediato**
-* **Entre em contato com uma [linha de ajuda ou serviço de apoio local](/safety/pt-BR/community-support/sexual-assault?lang=pt-BR)**
+* **Entre em contato com uma [linha de ajuda ou serviço de apoio local](/safety/pt-BR/community-support/sexual-assault-resources?lang=pt-BR)**
 * **Se você acha que sua privacidade íntima foi violada no TikTok, denuncie [aqui](https://www.tiktok.com/legal/report/privacy?lang=pt-BR)**
 
 Mais informações
