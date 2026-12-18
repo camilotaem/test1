@@ -7,6 +7,7 @@ Percepções
 * Percepções
 * Confiança e Segurança
 
+  + Mantenha sua conta do TikTok protegida
   + Boas-vindas ao Blog de Transparência do TikTok
   + Atualizações nas nossas políticas de publicidade política
   + Como o TikTok combate comportamentos enganosos

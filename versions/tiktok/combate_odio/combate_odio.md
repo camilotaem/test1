@@ -9,7 +9,7 @@ Nosso compromisso
   + Nossa abordagem em relação à moderação de conteúdo
   + Segurança e bem-estar de jovens
   + Combate ao ódio
-  + Combate ao conteúdo de extremismo violento on-line
+  + Combate à disseminação de conteúdos de extremismo violento online
   + Engajamento de nossos conselhos consultivos
   + Combate à exploração e ao abuso sexual de crianças
 * Apoiar pesquisas independentes e transparência no conteúdo

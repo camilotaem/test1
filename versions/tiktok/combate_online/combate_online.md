@@ -1,6 +1,6 @@
-# Combate ao conteúdo de extremismo violento on-line
+# Combate à disseminação de conteúdos de extremismo violento online
 
-# Combate ao conteúdo de extremismo violento on-line
+# Combate à disseminação de conteúdos de extremismo violento online
 
 Nosso compromisso
 
@@ -9,7 +9,7 @@ Nosso compromisso
   + Nossa abordagem em relação à moderação de conteúdo
   + Segurança e bem-estar de jovens
   + Combate ao ódio
-  + Combate ao conteúdo de extremismo violento on-line
+  + Combate à disseminação de conteúdos de extremismo violento online
   + Engajamento de nossos conselhos consultivos
   + Combate à exploração e ao abuso sexual de crianças
 * Apoiar pesquisas independentes e transparência no conteúdo
@@ -17,37 +17,43 @@ Nosso compromisso
 * Defender os direitos humanos
 * Incentivo a pesquisas independentes
 
-O TikTok se destaca graças à diversidade de nossa comunidade mundial e queremos oferecer um espaço seguro onde as pessoas se sintam livres da influência ou exposição a conteúdo extremista que seja violento, de ódio ou de natureza criminosa. Embora o extremismo violento represente [uma porção muito pequena](/safety/pt-BR/transparency/community-guidelines-enforcement-2024-9) do volume total de conteúdo violento que removemos, estamos comprometidos em manter nossa plataforma livre desse conteúdo. Nossa abordagem permanece alerta e responsiva às formas complexas e em constante evolução com que os extremistas violentos se esforçam para usar as plataformas on-line. Isso inclui políticas robustas, investimento contínuo em revisão humana e tecnologia de moderação automatizada. Além de colaboração contínua com estudiosos e especialistas, incluindo nossos [Conselhos Consultivos](/safety/pt-BR/policies-and-engagement/advisory-councils); e educação do usuário. Nós consideramos as informações publicamente disponíveis de organizações, inclusive do [Conselho de Segurança das Nações Unidas](https://www.un.org/securitycouncil/content/un-sc-consolidated-list), para indicar indivíduos e organizações perigosos ou propagadores de ódio e mantê-los fora de nossa plataforma.
-
-Saiba mais sobre nossa abordagem de [combate ao ódio](/safety/pt-BR/policies-and-engagement/combating-hate) no TikTok.
+O TikTok é impulsionado pela diversidade de sua comunidade global e atua continuamente para garantir que a plataforma permaneça livre de conteúdos violentos, de ódio ou de caráter extremista. Embora esses conteúdos correspondam a uma [pequena parcela](/safety/pt-BR/transparency/cg-report) do material removido por descumprir nossas diretrizes, mantemos um compromisso sólido com a prevenção e a eliminação desse tipo de material em nossa plataforma. Nossa estratégia é fundamentada em políticas rigorosas, investimentos permanentes em tecnologias de moderação automatizada proativa e revisão humana especializada, além da colaboração contínua com pesquisadores e especialistas — incluindo os integrantes de nossos [Conselhos Consultivos](/safety/pt-BR/policies-and-engagement/advisory-councils), e de iniciativas voltadas à conscientização dos usuários. Essa atuação nos permite acompanhar de perto e responder às diferentes formas, cada vez mais complexas e dinâmicas, utilizadas por extremistas violentos para explorar plataformas online.
 
 ## **Políticas**
 
-Conforme explicado em nossas [Diretrizes da Comunidade](/safety/pt-BR/policies-and-engagement/safety-civility#1), o TikTok não permite a participação de organizações ou indivíduos propagadores de ódio e violência na plataforma, nem a promoção ou o apoio material a eles. Isso inclui os extremistas violentos, que são grupos não estatais, inclusive aqueles designados pelas Nações Unidas, que ameaçam ou usam violência contra civis para fins políticos, religiosos, étnicos ou ideológicos. Quando tomamos conhecimento do conteúdo de violação, agimos imediatamente para removê-lo, banimos as contas e denunciamos os casos para a fiscalização da lei conforme apropriado.  
-  
-Nossas políticas foram criadas para impedir que extremistas violentos tenham qualquer presença em nossa plataforma e para atenuar discursos extremistas violentos. Elas são guiadas pelos seguintes princípios:
+O TikTok não permite que [organizações ou indivíduos envolvidos em atividades violentas ou na promoção do ódio](/safety/pt-BR/policies-and-engagement/safety-civility) estejam presentes em nossa plataforma. Da mesma forma, não autorizamos a promoção desses agentes nem o fornecimento de qualquer tipo de apoio material a eles. Essa proibição abrange os extremistas violentos, caracterizados como grupos ou indivíduos não estatais que praticam ou defendem atos de violência contra civis com a finalidade de alcançar objetivos políticos, religiosos, étnicos ou ideológicos, por meios reconhecidos como violações das normas internacionais. Nós consideramos as informações publicamente disponíveis de organizações, inclusive do [Conselho de Segurança das Nações Unidas](https://www.un.org/securitycouncil/content/un-sc-consolidated-list), para indicar indivíduos e organizações perigosos ou propagadores de ódio e mantê-los fora de nossa plataforma. Saiba mais sobre nossa abordagem de [combate ao ódio](/safety/pt-BR/policies-and-engagement/combating-hate) no TikTok.
 
-* Impedir que extremistas violentos usem nossa plataforma para causar prejuízos.
-* Proteger os debates em nossa plataforma.
-* Defender os direitos humanos, as obrigações regulatórias e leis internacionais.
-* Entender o contexto local e as experiências de comunidades afetadas pelo extremismo violento.
-* Colaborar com parceiros do setor e da sociedade civil antes de tomar decisões que afetam desproporcionalmente certas comunidades.
+Sempre que identificamos conteúdos que descumprem nossas diretrizes, adotamos providências imediatas, que podem incluir a remoção do material, o encerramento das contas envolvidas e, quando necessário, a denúncia dos casos às autoridades competentes.
 
-Embora as metodologias do extremismo violento e as técnicas de evasão continuem a evoluir, interagimos com especialistas em segurança e proteção e parceiros de detecção de ameaças em todo o mundo para entender as tendências e avaliar regularmente nossas políticas e práticas. Extremistas violentos aproveitam as plataformas on-line para divulgar materiais, fazer recrutamentos para a missão e para exaltar ações, além de também descentralizar a rede deles. Adaptamos nossas políticas e práticas especificamente para reconhecer e responder às complexidades da luta contra o extremismo violento e para prevenir e interromper possíveis danos no mundo real.
+Nossa política tem como finalidade impedir que discursos violentos e manifestações de extremismo violento estabeleçam qualquer forma de presença em nossa plataforma. Nossa atuação é orientada pelos seguintes princípios:
 
-* Não é permitido conteúdo que promova, facilite, recrute ou fale em nome de organizações que defendem uma ideologia de extremismo violento ou que tenham cometido violência em nome de tal ideologia. Adotamos a mesma abordagem para indivíduos de destaque que se tornam figuras cultuadas por ideologias de extremismo violento. Nossa abordagem para organizações e indivíduos reduz o possível uso de nossa plataforma para exaltar o extremismo violento ou inspirar outras pessoas a imitar ações, que podem causar prejuízos no mundo real.
-* Para interromper a missão de radicalizar internautas e tentativas de recrutar para sua missão, removemos toda associação positiva com organizações ou indivíduos avaliados como representantes de uma ameaça on-line e off-line significativa.
-* Muitas vezes, as ideias dessas organizações e indivíduos são propagadas por outras pessoas. Proibimos conteúdo que apoie as ações, a propaganda ou forneça ajuda monetária para uma entidade que consideramos como uma extremista violenta. O conteúdo que parecer neutro, mas citar um organização ou indivíduo extremista violento, deve deixar claro que não há intenção de promovê-lo.Abrimos exceções limitadas para discussões sobre organizações políticas violentas e [conteúdo educacional e documental](/safety/pt-BR/policies-and-engagement/enforcement#1) que aumenta a conscientização sobre os danos de agentes extremistas violentos.
-* Nem todo comportamento violento on-line está vinculado a um grupo ou indivíduo extremista violento identificado. No entanto, as ações ou mensagens off-line de organizações extremistas violentas ou indivíduos podem inspirar as ações de outras pessoas que compartilham seu conteúdo on-line. Portanto, aplicamos políticas que proíbem elogios, incitação ou exaltação de violência, ou a facilitação de mais violência que poderia refletir as táticas de entidades extremistas violentas.
-* Além de encerrar contas que violem nossas políticas, também podemos banir todas as contas existentes do titular da conta em nossa plataforma. Também baniremos contas se soubermos que o titular da conta é um [agente extremista](/safety/pt-BR/policies-and-engagement/safety-civility?lang=pt-BR&cgversion=2024H1update#3) violento. Podemos considerar atividades fora da plataforma relacionadas ao extremismo violento para ajudar a tomar decisões sobre o banimento dessas contas.
-* Se acreditarmos que existe uma ameaça específica, crível e iminente à vida humana ou de lesão física grave, denunciaremos isso diretamente para as autoridades de fiscalização da lei competentes. Se uma agência de fiscalização da lei buscar informações sobre usuários do TikTok, avaliaremos e responderemos a essas solicitações de acordo com nossas [Diretrizes para Aplicação da Lei](/safety/pt-BR/tools-and-guides/tiktok-law-enforcement-guidelines).
-* Além disso, temos regras adicionais para a remoção de conteúdo violento divulgadas no Feed Para Você. Nosso sistema de recomendação foi criado para descoberta e isso significa que o Feed Para Você das pessoas deve refletir diversos tópicos e criadores. Saiba mais sobre [como o TikTok recomenda conteúdo](https://www.tiktok.com/support/faq_detail?id=7655285288050104852&category=web_accounthttps://www.tiktok.com/support/faq_detail?id=7655285288050104852&category=web_account).
+* Impedir que extremistas violentos utilizem nossa plataforma para provocar danos.
+* Garantir a proteção do discurso contrário em nossa plataforma.
+* Observar os [direitos humanos](/safety/pt-BR/policies-and-engagement/upholding-human-rights), as obrigações regulatórias e as normas do direito internacional.
+* Considerar o contexto local e as vivências das comunidades impactadas pelo extremismo violento.
+* Atuar em parceria com representantes do setor e da sociedade civil.
 
-## **Detecção e aplicação**
+Considerando que os métodos e as estratégias de evasão empregados por extremistas violentos estão em constante transformação, mantemos parcerias com especialistas em segurança e organizações especializadas em identificação de ameaças em diferentes partes do mundo, com o objetivo de acompanhar tendências e reavaliar periodicamente nossas políticas e procedimentos. Os extremistas violentos recorrem às plataformas online não somente para compartilhar conteúdo, atrair novos seguidores e enaltecer suas ações, mas também para expandir sua influência por meio de diferentes canais. Diante desses desafios, ajustamos nossas políticas e mecanismos de aplicação para enfrentá-los e contribuir para a prevenção de possíveis danos no mundo real. Por exemplo:
 
-Para proteger nossa comunidade e plataforma, removemos conteúdo e contas que violam nossas Diretrizes da Comunidade. Informações sobre o volume e a natureza do conteúdo e das contas removidas da nossa plataforma são compartilhadas em nossos [relatórios de transparência](/safety/pt-BR/transparency/reports) trimestrais. Usamos [tecnologias de moderação avançadas juntamente com especialistas humanos em segurança](/safety/pt-BR/policies-and-engagement/content-moderation) para identificar e remover conteúdo relacionado ao extremismo violento e entidades extremistas. Nossa tecnologia consegue atuar rapidamente diante de violações claras e também sinalizar possíveis violações para que sejam analisadas por pessoas. Essa abordagem favorece uma aplicação precisa e consistente das regras, permitindo que a tecnologia lide com casos claros, enquanto moderadores humanos e equipes de segurança se concentram em casos novos ou complexos e equilibram a liberdade de expressão com a prevenção de danos.
+**Organizações e extremistas violentos**
 
-### Detecção e aplicação automatizadas
+**Recrutamento e radicalização**
+
+**Propaganda e apoio**
+
+**Comportamento violento online**
+
+**Medidas aplicadas a contas**
+
+**Denúncia de ameaças iminentes**
+
+## Detecção e aplicação
+
+Usamos [tecnologias de moderação avançadas juntamente com especialistas humanos em segurança](/safety/pt-BR/policies-and-engagement/content-moderation) para identificar e remover conteúdo relacionado ao extremismo violento e entidades extremistas. Nossa tecnologia consegue atuar rapidamente diante de violações claras e também sinalizar possíveis violações para que sejam analisadas por pessoas. Essa abordagem favorece uma aplicação precisa e consistente das regras, permitindo que a tecnologia lide com casos claros, enquanto moderadores humanos e equipes de segurança se concentram em casos novos ou complexos e equilibram [a liberdade de expressão com a prevenção de danos](/safety/pt-BR/policies-and-engagement/community-principles).
+
+### **Como usamos a tecnologia**
+
+A tecnologia exerce uma função essencial no combate ao discurso de ódio e aos comportamentos odiosos no TikTok. A maior parte dos conteúdos que violam nossas regras é [identificada proativamente e removida](/safety/pt-BR/transparency/cg-report) em larga escala. Entre as tecnologias utilizadas, estão:
 
 **Baseado em visão**
 
@@ -75,12 +81,10 @@ A análise humana continua sendo essencial para nossos esforços de combate a co
 
 ## **Trabalhando em conjunto**
 
-No TikTok, acreditamos que a colaboração é fundamental para resolver as questões mais importantes de hoje, incluindo a prevenção e interrupção de conteúdo de extremismo violento on-line. Mantemos relacionamento sólidos com agências de fiscalização da lei nacionais e internacionais. Também interagimos com órgãos governamentais e reguladores, inclusive priorizando nossa [conformidade regulatória](/safety/pt-BR/transparency/tco-report-2024) e nossos relatórios [regulatórios](/safety/pt-BR/transparency/dsa-transparency) e de [transparência voluntária](/safety/pt-BR/transparency/community-guidelines-enforcement-2024-9).
+No TikTok, entendemos que a cooperação é indispensável para enfrentar os desafios mais importantes da sociedade atualmente, entre eles, a prevenção e o combate à disseminação de conteúdos de extremismo violento no ambiente online. Estabelecemos relações consistentes com órgãos de aplicação da lei, em âmbito nacional e internacional, e mantemos uma atuação conjunta com instituições governamentais e entidades reguladoras — inclusive por meio de nosso compromisso com a [conformidade regulatória](/safety/pt-BR/transparency/dsa-transparency) e [relatórios de transparência.](/safety/pt-BR/transparency/cg-report)
 
-Temos orgulho de ser membros da [Tech Against Terrorism](https://newsroom.tiktok.com/en-us/partnering-to-prevent-violent-extremism), que apoia a indústria tecnológica no combate à exploração terrorista da Internet ao passo que respeita os direitos humanos. Ser membro da Tech Against Terrorism fornece suporte prático e operacional às equipes Trust & Safety encarregadas de impedir que extremistas violentos usem nossa plataforma para causar prejuízos. Trabalhamos com eles para fortalecermos nossas políticas e ficarmos por dentro das tendências e aprendizados atuais. O TikTok atualmente participa dos grupos de trabalho anuais do GIFCT (Fórum Global da Internet contra o Terrorismo), a fim de aprender e contribuir com as melhores práticas do setor.
+Temos orgulho de fazer parte da [Tech Against Terrorism](https://techagainstterrorism.org/home) e do [Global Internet Forum to Counter Terrorism](https://gifct.org/membership/) (GIFCT). Por meio dessas parcerias, nossas equipes Trust & Safety realizam trocas e recebem apoio prático e operacional, permitindo compreender melhor as ameaças emergentes e desenvolver respostas adequadas, enquanto aprimoram continuamente nossas políticas e nossa atuação geral.
 
-Estamos cientes do potencial uso da IA por extremistas violentos para recrutamento e radicalização, e para apoiar um AIGC (conteúdo gerado por AI responsável e transparente) em nossa plataforma, somos membros da C2PA (Coalizão para Proveniência e Autenticidade de Conteúdo) e adotamos as suas [Credenciais de Conteúdo](https://c2pa.org/), que habilitam nossos sistemas a reconhecer e classificar instantaneamente o conteúdo gerado por AIGC. O TikTok também foi a primeira plataforma de mídias sociais ou entretenimento a apoiar a [Partnership on AI’s Framework for Responsible Practices for Synthetic Media](https://syntheticmedia.partnershiponai.org/) e continuou a aprimorar a Estrutura com um [estudo de caso](https://partnershiponai.org/tiktok-framework-case-study/?_gl=1*70knet*_ga*NjU5NTkzOTY2LjE3MzI2NDAzNjA.*_ga_3XTEWHLJEB*MTczODkyOTc5Mi40LjEuMTczODkyOTk1OS4wLjAuMA..) sobre nossos esforços de transparência de IA.
+Além disso, mantemos uma colaboração próxima com os integrantes de nossos [Conselhos Consultivos](/safety/pt-BR/policies-and-engagement/advisory-councils) globais, que contribuem com conhecimentos e perspectivas variadas, incluindo especialistas em segurança de jovens, liberdade de expressão, combate ao terrorismo e outras áreas relacionadas à segurança. As contribuições desses profissionais auxiliam na criação de políticas e procedimentos preparados para os desafios futuros.
 
-Trabalhamos em estreita colaboração com os membros de nossos [Conselhos Consultivos de Conteúdo e Segurança](/safety/pt-BR/policies-and-engagement/advisory-councils), que representam diversas experiências e perspectivas e são especialistas em segurança para jovens, liberdade de expressão, contraterrorismo e outros tópicos de segurança e que nos ajudam a desenvolver políticas e processos inovadores.
-
-Continuamos a interagir com nossos colegas do setor, órgãos governamentais, sociedade civil e acadêmicos para promover a colaboração e o compartilhamento de informações e combater atividades terroristas e de extremismo violento on-line. Nossa união com outras pessoas no setor reflete nosso desejo de interagir com a maior comunidade de especialistas de maneira responsável. Nosso objetivo é ajudar a erradicar o conteúdo extremista violento on-line e compartilhar aprendizados com todos nesse processo.
+De maneira mais abrangente, seguimos em contato com representantes do setor, autoridades governamentais, organizações da sociedade civil e instituições acadêmicas, com o intuito de promover a cooperação e o intercâmbio de informações no enfrentamento de atividades terroristas e de extremismo violento no ambiente online. O trabalho conjunto com uma comunidade diversificada de especialistas demonstra nosso compromisso em lidar com esses riscos de forma responsável. Nosso propósito é colaborar para eliminar conteúdos de extremismo violento no ambiente online, promovendo, simultaneamente, o compartilhamento de conhecimentos e experiências com outras partes interessadas.
