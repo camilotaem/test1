@@ -22,9 +22,11 @@ Mais
 4. Passe o cursor sobre a coluna **Aviso** e clique no link fornecido.
 5. Digite o motivo da contestação e clique em **Enviar**.
 
+**Observação para usuários do Gerenciador de Conteúdo do Studio**: se você gerencia vídeos nessa ferramenta, faça login no **Gerenciador**, selecione **Vídeos** no menu à esquerda, encontre o vídeo afetado, passe o cursor sobre o **aviso** e clique no link fornecido para seguir as etapas na tela e enviar sua contestação. As notificações por e-mail não são enviadas ao Gerenciador de Conteúdo do Studio para ações relacionadas às diretrizes da comunidade. Acesse a página "Vídeos" em um computador para ver os avisos e enviar contestações.
+
 #### No caso de uma playlist ou miniatura:
 
-Você vai receber um e-mail se sua playlist ou miniatura for removida por uma violação das Diretrizes da Comunidade. Caso acredite que o conteúdo não viola essas Diretrizes e a remoção foi um erro, use o formulário fornecido no e-mail para enviar uma contestação.
+Você vai receber um e-mail se sua playlist ou miniatura for removida por uma violação das Diretrizes da Comunidade. Caso acredite que o conteúdo não viola as Diretrizes da Comunidade e a remoção foi um erro, use o formulário fornecido no e-mail para enviar uma contestação.
 
 **Observação**: excluir o vídeo não vai resolver a advertência. Se você fizer isso, a advertência continuará no seu canal, e você não vai poder enviar outra contestação.
 
