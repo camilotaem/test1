@@ -30,8 +30,8 @@ Esta política, juntamente com as políticas e diretrizes mencionadas acima, reg
 * As mensagens são cobradas de acordo com nossa[**política de preços**](https://developers.facebook.com/docs/whatsapp/pricing).
 * You may use automation when responding during the 24-hour window, but must also have available prompt, clear, and direct escalation paths. These escalation paths include:
   + Transferência para um agente humano na conversa
-  + Número de telefone
-  + E-mail
+  + Telefone
+  + Email
   + Suporte na web (no site da empresa)
   + Visitas à loja (por exemplo, a uma loja de varejo ou agência bancária), ou
   + Formulário de suporte
@@ -41,7 +41,7 @@ Esta política, juntamente com as políticas e diretrizes mencionadas acima, reg
 * Você é responsável e deve obter qualquer aviso, permissão e consentimento necessário para coletar, usar e compartilhar informações e conteúdo de terceiros. Isso inclui a manutenção de uma política de privacidade publicada, bem como o cumprimento das leis aplicáveis.
 * Não use dados obtidos por meio da nossa plataforma sobre uma pessoa contatada via WhatsApp, com exceção do conteúdo das conversas, para nenhuma outra finalidade além de oferecer suporte à troca de mensagens com essa pessoa.
 * Não divulgue nem peça às pessoas que divulguem números completos de cartão de pagamento individual, números de conta financeira, números de documentos de identidade ou outras informações confidenciais.
-* Não utilize o WhatsApp para fornecer telemedicina nem enviar ou solicitar informações relacionadas à saúde se as leis aplicáveis proibirem a distribuição dessas informações a sistemas que não cumprem os requisitos necessários para processar informações relacionadas à saúde.
+* Não utilize o WhatsApp para fornecer atendimento de telemedicina nem enviar ou solicitar informações relacionadas à saúde se as leis aplicáveis proibirem a distribuição dessas informações a sistemas que não cumprem os requisitos necessários para processar informações relacionadas à saúde.
 * Você deve garantir, por meio de medidas técnicas e organizacionais, que as mensagens sejam protegidas de acordo com a maioridade legal e os requisitos geográficos e obedeçam a todas as leis locais aplicáveis, códigos do setor, diretrizes, licenças e requisitos regulatórios relativos a idade, privacidade e segurança de cada país.
 * Você não deve encaminhar ou, de qualquer outra forma, compartilhar informações de uma conversa com clientes com nenhum outro cliente.
 
@@ -89,7 +89,7 @@ Requisitos adicionais para mensagens sobre Setores regulamentados na Plataforma 
 * As mensagens sobre qualquer Setor regulamentado por meio da Plataforma do WhatsApp Business não podem ser enviadas para pessoas menores de 18 anos.
 * Em jogos e apostas com dinheiro real, se o seu país/a sua região proíbe determinadas atividades, como apostas, jogos de habilidade/azar e/ou quaisquer outras atividades relacionadas, seu uso de mensagens comerciais não deve incluir essas atividades proibidas e deve incluir apenas aquelas que são legais.
 
-#### Exceções para Setores regulamentados – Países permitidos
+#### Exceções para setores regulamentados – Países permitidos
 
 Jogos de azar e apostas online – Países permitidos 
 
@@ -97,7 +97,6 @@ Jogos de azar e apostas online – Países permitidos
 
 As mensagens do WhatsApp Business que promovem jogos de azar e apostas online devem estar em conformidade com todas as leis locais aplicáveis, códigos do setor, diretrizes e licenças exigidos ou estabelecidos, além de cumprir com os requisitos de idade e país consistentes com as leis locais aplicáveis. Não é possível enviar mensagens para pessoas menores de 18 anos.
 
-* Austrália
 * Japão
 * Colômbia
 * México
@@ -118,7 +117,7 @@ As mensagens do WhatsApp Business que promovem medicamentos de venda livre devem
 * Bangladesh
 * Barbados
 * Belize
-* Bermudas
+* Bermuda
 * Butão
 * Bolívia
 * Brasil
@@ -161,7 +160,7 @@ As mensagens do WhatsApp Business que promovem medicamentos de venda livre devem
 * Martinica
 * México
 * Mongólia
-* Mianmar
+* Myanmar
 * Nauru
 * Nepal
 * Nova Caledônia
@@ -211,7 +210,7 @@ As mensagens do WhatsApp Business que promovem bebidas alcoólicas devem estar e
 * Austrália
 * Barbados
 * Belize
-* Bermudas
+* Bermuda
 * Butão
 * Bolívia
 * Brasil
@@ -252,7 +251,7 @@ As mensagens do WhatsApp Business que promovem bebidas alcoólicas devem estar e
 * Martinica
 * México
 * Mongólia
-* Mianmar
+* Myanmar
 * Nauru
 * Nova Caledônia
 * Nova Zelândia
@@ -290,7 +289,7 @@ As mensagens do WhatsApp Business que promovem bebidas alcoólicas devem estar e
 
 Para enviar mensagens aos usuários a fim de promover jogos de azar e apostas online (um subconjunto de jogos de azar e apostas com dinheiro real), as organizações precisarão:
 
-* Solicitar permissão da Meta Platforms, Inc. usando este [**formulário de inscrição**](https://www.facebook.com/help/contact/1162151368428352). Observe que as empresas só podem fazer a solicitação para enviar mensagens a pessoas em determinados países.
+* Solicitar permissão da Meta Platforms, Inc. usando este [**formulário de inscrição**](https://business.facebook.com/latest/settings/authorizations_verifications). Observe que as empresas só podem fazer a solicitação para enviar mensagens a pessoas em determinados países.
 * Fornecer evidências de que as atividades de jogos de azar e apostas online são devidamente licenciadas por um regulador ou de outra forma estabelecidas como legais nos países listados na Seção 5 para os quais a empresa deseja enviar mensagens.
 
 Definimos jogos de azar e apostas online como qualquer produto ou serviço em que algo de valor monetário é incluído como parte da entrada ou do prêmio. O valor monetário inclui, entre outros, dinheiro ou moedas digitais como o Bitcoin.
@@ -308,7 +307,7 @@ As atividades a seguir não exigem permissão da Meta para enviar mensagens na P
 * Promoções de prêmios que envolvem a compra de um produto pelo preço normal de varejo, desde que os jogos de azar online não sejam o principal modelo de negócios da empresa ou de qualquer marca exibida.
 * Jogos totalmente gratuitos.
 
-### 7. Consequências e atualizações
+### 7. Aplicação e atualizações
 
 * Poderemos restringir ou remover seu acesso ao WhatsApp Business, ou limitar o envio de mensagens da sua conta, se você receber uma quantidade significativa de feedback negativo, se causar danos ao WhatsApp ou a nossos usuários ou se violar ou incentivar outras pessoas a violar nossos termos ou políticas, conforme determinado a nosso critério exclusivo.
 * Promover conversas de alta qualidade entre pessoas e empresas é uma prioridade. Os usuários podem bloquear ou denunciar empresas. Nossos sistemas podem limitar a quantidade de mensagens que uma empresa pode enviar ou de ligações que ela pode iniciar, com base nesse feedback do usuário.
@@ -319,7 +318,7 @@ As atividades a seguir não exigem permissão da Meta para enviar mensagens na P
 
 Informações adicionais sobre como detectamos violações dos nossos termos e políticas estão disponíveis nas [**Diretrizes de Mensagens do WhatsApp**](https://www.whatsapp.com/legal/messaging-guidelines).
 
-Para saber mais sobre os processos de Monitoramento da Plataforma, acesse a página [**Monitoramento da Política da Plataforma do WhatsApp Business**](https://developers.facebook.com/docs/whatsapp/overview/policy-enforcement).
+Para saber mais sobre os processos de aplicação da plataforma, acesse a página [**Aplicação da Política da Plataforma do WhatsApp Business**](https://developers.facebook.com/docs/whatsapp/overview/policy-enforcement).
 
 ## Boas práticas
 
@@ -343,7 +342,7 @@ Para manter conversas de alta qualidade no WhatsApp, aplicamos as medidas necess
 
 Se você acha que sua conta não violou nossas políticas ou termos, consulte os recursos a seguir para saber mais sobre como enviar um recurso:
 
-* Para obter mais informações sobre as medidas tomadas em relação ao app WhatsApp Business, incluindo como enviar um recurso, consulte a <![CDATA[[**]]>página da Central de Ajuda para Empresas<![CDATA[**](https://www.facebook.com/business/help/692706745267064#:~:text=File%20an%20appeal%20by%20requesting%20a%20review,-Here's%20how%20to&text=Select%20the%20policy%20issue%20that,want%20included%20in%20the%20review)]]>.
+* Para obter mais informações sobre as medidas tomadas em relação ao app WhatsApp Business, incluindo como enviar um recurso, consulte a <![CDATA[[]]><![CDATA[**]]>página da Central de Ajuda para Empresas<![CDATA[**]]><![CDATA[](https://www.facebook.com/business/help/692706745267064#:~:text=File%20an%20appeal%20by%20requesting%20a%20review,-Here's%20how%20to&text=Select%20the%20policy%20issue%20that,want%20included%20in%20the%20review)]]>.
 * Para obter mais informações sobre as medidas tomadas em relação à Plataforma do WhatsApp Business, incluindo como enviar um recurso, consulte a página [**Aplicação da política – Plataforma do WhatsApp Business**](https://developers.facebook.com/docs/whatsapp/overview/policy-enforcement).
 * Para obter mais informações sobre contas banidas, leia [**este artigo**](https://faq.whatsapp.com/465883178708358) da nossa Central de Ajuda.
 
