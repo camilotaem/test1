@@ -17,7 +17,7 @@ Essas medidas ajudam a manter as conversas do WhatsApp pessoais. Além disso, el
 
 Caso queira compartilhar um conteúdo com várias pessoas de uma só vez, recomendamos que você crie um grupo ou compartilhe links. Saiba como criar um grupo e convidar pessoas [neste artigo](https://faq.whatsapp.com/3242937609289432/?helpref=faq_content).
 
-![](https://scontent.whatsapp.net/v/t39.8562-34/795253779_1439520378080561_4351654154149377432_n.png?ccb=1-7&_nc_sid=73b08c&_nc_ohc=JVYuFmbQs9cQ7kNvwEWJ66A&_nc_oc=Adqh4aRHRp8Gxzw5KcDO4nFD4lXctZnTxJc3xkuM7mY4EWZuAs309s_LHBcc-2jdfUw&_nc_zt=3&_nc_ht=scontent.whatsapp.net&_nc_gid=jFglwb0v00rtQsq6V9g1TA&_nc_ss=7f389&oh=01_Q5Aa6gESSSpAMaC2_M67wepvsAeqsFO-LYAQMkA3QfAwfR6kpg&oe=6B3DB0EC)
+![](https://scontent.whatsapp.net/v/t39.8562-34/795253779_1439520378080561_4351654154149377432_n.png?ccb=1-7&_nc_sid=73b08c&_nc_ohc=JVYuFmbQs9cQ7kNvwGYn76U&_nc_oc=Adr8gtZX2YhF389jlpV_2JhGdZxtJZ4Y4DbL_ls8smFPG6rkHlijuhOzIBOGKLRjlvA&_nc_zt=3&_nc_ht=scontent.whatsapp.net&_nc_gid=OYvXaltQj3lsX7MuWHHGpA&_nc_ss=7f389&oh=01_Q5Aa6gG6jPQudSSVJXyKytmZPOPy4MS8z4JmL1Cr8w6gR7lIBg&oe=6B3ECA2C)
 
 ## Mensagens encaminhadas e a criptografia de ponta a ponta
 
